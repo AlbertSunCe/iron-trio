@@ -8,7 +8,7 @@
 
 ## 立即试玩
 
-**[点击开始试玩（最好用手机）]([https://sp6ewhmunaigy.kimi.site/])**
+**[点击开始试玩（最好用手机）](https://sp6ewhmunaigy.kimi.site/)**
 
 手机扫码试玩：
 
